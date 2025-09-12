@@ -1,0 +1,29 @@
+# Archivos de Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Archivos de Django
+db.sqlite3
+*.log
+staticfiles/
+media/
+
+# Configuración y secretos
+.env
+
+# Archivos de IDEs/editores
+.vscode/
+.idea/
+*.swp
+
+# Archivos de migraciones de Django (opcional si no quieres subirlas)
+# */migrations/*.py
+# !*/migrations/__init__.py
