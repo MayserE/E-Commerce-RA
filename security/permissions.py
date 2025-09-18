@@ -9,5 +9,5 @@ class IsAdminUser(BasePermission):
                 request.user
                 and request.user.is_authenticated
                 and hasattr(request.user, 'role')
-                and request.user.role == Role.ADMIN
+                and request.user.role.name == "ADMINISTRADOR"
         )

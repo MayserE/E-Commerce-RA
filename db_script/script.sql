@@ -5,7 +5,7 @@ EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE TABLE permissions
 (
     id          UUID         NOT NULL DEFAULT uuid_generate_v4(),
-    code        VARCHAR(128) NOT NULL,
+    code        VARCHAR(128) NOT NULL UNIQUE,
     description VARCHAR(128) NOT NULL,
     PRIMARY KEY (id)
 );

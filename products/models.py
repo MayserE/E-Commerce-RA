@@ -27,15 +27,3 @@ class ProductImage(models.Model):
     product = models.ForeignKey(Product, related_name='product_images', on_delete=models.CASCADE)
     created_at = models.DateTimeField()
     url = models.TextField()
-
-
-class BranchOfficeProduct(models.Model):
-    class Meta:
-        db_table = 'branch_office_products'
-
-    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
-    branch_office = models.ForeignKey(BranchOffice, on_delete=models.CASCADE)
-    product = models.ForeignKey(Product, related_name='branch_office_products', on_delete=models.CASCADE)
-    created_at = models.DateTimeField()
-    updated_at = models.DateTimeField()
-    stock = models.PositiveIntegerField()
