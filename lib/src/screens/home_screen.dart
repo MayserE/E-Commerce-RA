@@ -286,6 +286,36 @@ class _HomeScreenState extends State<HomeScreen> {
                 },
               ),
             ),
+
+            //Barra de Mas cercanos - ver todos
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(
+                  "Mas Ceranos",
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.black
+                  ),
+                ),
+                TextButton(
+                  onPressed: (){
+                    //FALTA COMPLETA PARA QUE HAGA LA ACCION
+                  },
+                  child: Text(
+                    "Ver Todos",
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Colors.orange,
+                      fontWeight: FontWeight.bold
+                    ),
+                  ),
+                )
+              ],
+            )
+            
+
           ],
         ),
       ),
